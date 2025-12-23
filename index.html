@@ -33,8 +33,7 @@
 
     <section class="hero-cinematic">
         <div class="hero-bg-wrapper">
-            <img src="https://images.unsplash.com/photo-1572252009286-268acec5ca0a?q=80&w=2070" alt="Ancient Egypt"
-                class="hero-img">
+            <img src="https://images.unsplash.com/photo-1572252009286-268acec5ca0a?q=80&w=2070" alt="Ancient Egypt" class="hero-img">
             <div class="vignette-overlay"></div>
         </div>
 
@@ -67,9 +66,7 @@
 
         <div class="eras-grid">
             <a href="pharaoh.html" class="era-card reveal">
-                <div class="era-img"
-                    style="background-image: url('https://api.duniagames.co.id/api/content/upload/file/10295136231695719970.jpg');">
-                </div>
+                <div class="era-img" style="background-image: url('https://api.duniagames.co.id/api/content/upload/file/10295136231695719970.jpg');"></div>
                 <div class="era-info">
                     <span class="era-tag">2600 ق.م</span>
                     <h3>العصر الفرعوني</h3>
@@ -79,9 +76,7 @@
             </a>
 
             <a href="coptic.html" class="era-card reveal">
-                <div class="era-img"
-                    style="background-image: url('https://gate.ahram.org.eg/daily/Media/News/2015/1/4/2015-635560051379709477-970.jpg');">
-                </div>
+                <div class="era-img" style="background-image: url('https://gate.ahram.org.eg/daily/Media/News/2015/1/4/2015-635560051379709477-970.jpg');"></div>
                 <div class="era-info">
                     <span class="era-tag">القرن 1 م</span>
                     <h3>العصر القبطي</h3>
@@ -91,9 +86,7 @@
             </a>
 
             <a href="islamic.html" class="era-card reveal">
-                <div class="era-img"
-                    style="background-image: url('https://www.elbyan.com/wp-content/uploads/a-brief-history-abbasid-era-5-historical-features-best-islamic-ages.jpg');">
-                </div>
+                <div class="era-img" style="background-image: url('https://www.elbyan.com/wp-content/uploads/a-brief-history-abbasid-era-5-historical-features-best-islamic-ages.jpg');"></div>
                 <div class="era-info">
                     <span class="era-tag">641 م</span>
                     <h3>العصر الإسلامي</h3>
@@ -109,62 +102,80 @@
         <p>© 2025 كِمِت - جميع الحقوق محفوظة لرحلة عبر الزمن</p>
     </footer>
 
-<script>
-    const monuments = [
-        { name: "العصر الفرعوني (كل المعالم)", url: "pharaoh.html" },
-        { name: "العصر القبطي (كل المعالم)", url: "coptic.html" },
-        { name: "العصر الإسلامي (كل المعالم)", url: "islamic.html" },
-        { name: "أهرامات الجيزة", url: "pharaoh.html" },
-        { name: "أبو الهول", url: "pharaoh.html" },
-        { name: "هيرموبوليس", url: "pharaoh.html" },
-        { name: "معبد الكرنك", url: "pharaoh.html" },
-        { name: "معبد الأقصر", url: "pharaoh.html" },
-        { name: "معبد حتشبسوت", url: "pharaoh.html" },
-        { name: "أبو سمبل", url: "pharaoh.html" },
-        { name: "جبانة البجوات", url: "pharaoh.html" },
-        { name: "الكنيسة المعلقة", url: "coptic.html" },
-        { name: "كنيسة أبي سرجة", url: "coptic.html" },
-        { name: "دير القديس أنطونيوس", url: "coptic.html" },
-        { name: "الدير الأبيض", url: "coptic.html" },
-        { name: "الدير الأحمر", url: "coptic.html" },
-        { name: "جامع عمرو بن العاص", url: "islamic.html" },
-        { name: "الجامع الأزهر", url: "islamic.html" },
-        { name: "مسجد السلطان حسن", url: "islamic.html" },
-        { name: "قلعة صلاح الدين", url: "islamic.html" }
-    ];
+    <script>
+        /* 1. قاعدة بيانات البحث */
+        const monuments = [
+            { name: "العصر الفرعوني (كل المعالم)", url: "pharaoh.html" },
+            { name: "العصر القبطي (كل المعالم)", url: "coptic.html" },
+            { name: "العصر الإسلامي (كل المعالم)", url: "islamic.html" },
+            { name: "أهرامات الجيزة", url: "pharaoh.html" },
+            { name: "أبو الهول", url: "pharaoh.html" },
+            { name: "هيرموبوليس", url: "pharaoh.html" },
+            { name: "معبد الكرنك", url: "pharaoh.html" },
+            { name: "معبد الأقصر", url: "pharaoh.html" },
+            { name: "معبد حتشبسوت", url: "pharaoh.html" },
+            { name: "أبو سمبل", url: "pharaoh.html" },
+            { name: "جبانة البجوات", url: "pharaoh.html" },
+            { name: "الكنيسة المعلقة", url: "coptic.html" },
+            { name: "كنيسة أبي سرجة", url: "coptic.html" },
+            { name: "دير القديس أنطونيوس", url: "coptic.html" },
+            { name: "الدير الأبيض", url: "coptic.html" },
+            { name: "الدير الأحمر", url: "coptic.html" },
+            { name: "جامع عمرو بن العاص", url: "islamic.html" },
+            { name: "الجامع الأزهر", url: "islamic.html" },
+            { name: "مسجد السلطان حسن", url: "islamic.html" },
+            { name: "قلعة صلاح الدين", url: "islamic.html" }
+        ];
 
-    const searchInput = document.getElementById('searchInput');
-    const searchResults = document.getElementById('searchResults');
+        /* 2. محرك البحث */
+        const searchInput = document.getElementById('searchInput');
+        const searchResults = document.getElementById('searchResults');
 
-    searchInput.addEventListener('input', function() {
-        const value = this.value.trim().toLowerCase();
-        searchResults.innerHTML = '';
-        
-        if (value.length > 0) {
-            const filtered = monuments.filter(m => m.name.toLowerCase().includes(value));
-            
-            if (filtered.length > 0) {
-                searchResults.style.display = 'block';
-                filtered.forEach(m => {
-                    const a = document.createElement('a');
-                    a.href = m.url;
-                    a.textContent = m.name;
-                    searchResults.appendChild(a);
-                });
+        searchInput.addEventListener('input', function() {
+            const value = this.value.trim().toLowerCase();
+            searchResults.innerHTML = '';
+            if (value.length > 0) {
+                const filtered = monuments.filter(m => m.name.toLowerCase().includes(value));
+                if (filtered.length > 0) {
+                    searchResults.style.display = 'block';
+                    filtered.forEach(m => {
+                        const a = document.createElement('a');
+                        a.href = m.url;
+                        a.textContent = m.name;
+                        searchResults.appendChild(a);
+                    });
+                } else {
+                    searchResults.style.display = 'none';
+                }
             } else {
                 searchResults.style.display = 'none';
             }
-        } else {
-            searchResults.style.display = 'none';
-        }
-    });
+        });
 
-    document.addEventListener('click', (e) => {
-        if (!searchInput.contains(e.target) && !searchResults.contains(e.target)) {
-            searchResults.style.display = 'none';
-        }
-    });
-</script>
+        /* 3. أنيميشن الظهور (Scroll Reveal) */
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                }
+            });
+        }, { threshold: 0.1 });
+
+        document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+        /* 4. تفعيل الرابط النشط في القائمة */
+        const currentPath = window.location.pathname.split("/").pop() || "index.html";
+        document.querySelectorAll('.nav-item').forEach(link => {
+            if (link.getAttribute('href') === currentPath) {
+                link.classList.add('active');
+            }
+        });
+
+        document.addEventListener('click', (e) => {
+            if (!searchInput.contains(e.target) && !searchResults.contains(e.target)) {
+                searchResults.style.display = 'none';
+            }
+        });
+    </script>
 </body>
-
 </html>
